@@ -1,2 +1,5 @@
 # cobalt-shell
-Lightweight Nuxt utilities and helpers (cobalt-shell)
+
+Lightweight `Nuxt` utilities maintained by @velvet-shell6.
+
+- Focus: Tinkering with compilers, parsers, and language servers after hours.
